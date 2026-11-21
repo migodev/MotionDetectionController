@@ -80,8 +80,8 @@ trait HelperVariablePresentation
 
             case VARIABLE_PRESENTATION_VALUE_PRESENTATION:
                 $normalized['kind'] = 'valuePresentation';
-                $normalized['min'] = $presentation['MIN'];
-                $normalized['max'] = $presentation['MAX'];
+                $normalized['min'] = $presentation['MIN'] ?? null;
+                $normalized['max'] = $presentation['MAX'] ?? null;
                 $normalized['digits'] = $presentation['DIGITS'] ?? null;
                 return $normalized;
 
